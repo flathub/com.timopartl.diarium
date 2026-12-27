@@ -17,8 +17,8 @@ modules:
     build-commands: [cp -a . /app/]
     sources:
       - type: archive
-        url: https://apps.timopartl.com/linux/diarium/Diarium-3.3.20-linux-x64.tar.xz
-        sha256: a00ed92f724fcbb96c5610470a8012041d9bffaac047843640ba1d2ab02f2727
+        url: https://apps.timopartl.com/linux/diarium/Diarium-3.3.21-linux-x64.tar.xz
+        sha256: 610227660a5b89e96e0455f5d245a000fc756f65897768a7703f24f0e9228b9a
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -27,8 +27,8 @@ modules:
           url-query: .archives.x86_64
           update-group: diarium
       - type: archive
-        url: https://apps.timopartl.com/linux/diarium/Diarium-3.3.20-linux-arm64.tar.xz
-        sha256: 0eacb1189770eb2974fc0fc069cefc0ce3a1363baa8a681f465ef5724e9cd603
+        url: https://apps.timopartl.com/linux/diarium/Diarium-3.3.21-linux-arm64.tar.xz
+        sha256: d9a3c2c7d3e16f3cb4e717b938d6a0f88dc9836500ad727cccbe261992b2e3b5
         only-arches: [aarch64]
         x-checker-data:
           type: json
